@@ -4,448 +4,206 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sania's Winter Wonderland ❄️</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- background:#101d30;color:#fff;
- font-family:Poppins,sans-serif;overflow-x:hidden;
-}
+body{background:#101d30;color:#fff;font-family:Poppins,sans-serif;overflow-x:hidden}
 button{font-family:inherit}
-.hero{
- min-height:100vh;position:relative;overflow:hidden;
- display:flex;align-items:center;justify-content:center;
- text-align:center;padding:25px;
- background:linear-gradient(180deg,#172b47,#6889a8 65%,#d8e9f5);
-}
-.hero:before{
- content:"";position:absolute;inset:0;
- background:radial-gradient(circle at 75% 15%,#fff9,transparent 22%);
-}
-.mountains{
- position:absolute;bottom:0;width:100%;height:60%;
-}
-.peak{
- position:absolute;bottom:0;width:0;height:0;
- border-left:190px solid transparent;
- border-right:190px solid transparent;
- border-bottom:380px solid #eaf3fa;
- filter:drop-shadow(0 8px 10px #263d58);
-}
+.hero{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;background:linear-gradient(180deg,#172b47,#6889a8 65%,#d8e9f5)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 15%,#fff9,transparent 22%)}
+.mountains{position:absolute;bottom:0;width:100%;height:60%}
+.peak{position:absolute;bottom:0;width:0;height:0;border-left:190px solid transparent;border-right:190px solid transparent;border-bottom:380px solid #eaf3fa;filter:drop-shadow(0 8px 10px #263d58)}
 .p1{left:-140px;transform:scale(1.1)}
 .p2{left:18%;transform:scale(1.5);border-bottom-color:#c8dbea}
 .p3{right:12%;transform:scale(1.35)}
 .p4{right:-190px;transform:scale(1.1)}
-.ground{
- position:absolute;bottom:0;width:100%;height:18%;
- background:linear-gradient(#f4faff,#b8d3e8);
- border-radius:50% 50% 0 0 / 15% 15% 0 0;
-}
+.ground{position:absolute;bottom:0;width:100%;height:18%;background:linear-gradient(#f4faff,#b8d3e8);border-radius:50% 50% 0 0 / 15% 15% 0 0}
 .hero-content{position:relative;z-index:3;max-width:650px}
 .tag{font-size:10px;letter-spacing:5px}
-.hero h1{
- font-family:'Playfair Display',serif;
- font-size:clamp(45px,10vw,85px);
- font-weight:400;color:#fff;
- text-shadow:0 5px 30px #152c48;
- margin:24px 0;
-}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(45px,10vw,85px);font-weight:400;color:#fff;text-shadow:0 5px 30px #152c48;margin:24px 0}
 .hero p{font-size:13px;line-height:2;color:#fff}
-.btn{
- padding:14px 25px;border:1px solid #ffffffaa;
- border-radius:40px;background:#ffffff22;
- color:white;cursor:pointer;margin:12px 5px;
- backdrop-filter:blur(10px);transition:.3s;
-}
+.btn{padding:14px 25px;border:1px solid #ffffffaa;border-radius:40px;background:#ffffff22;color:white;cursor:pointer;margin:12px 5px;backdrop-filter:blur(10px);transition:.3s}
 .btn:hover{background:white;color:#233c5b;transform:translateY(-3px)}
-.cable{
- position:absolute;top:24%;width:120%;left:-10%;
- height:2px;background:#eaf5ff;
- transform:rotate(-5deg);
-}
-.car{
- position:absolute;top:24%;left:-60px;
- font-size:35px;z-index:2;
- animation:ride 18s linear infinite;
-}
-@keyframes ride{
- to{left:110%}
-}
-.snow{
- position:fixed;top:-20px;z-index:15;
- color:white;pointer-events:none;
- animation:fall linear forwards;
- text-shadow:0 0 8px white;
-}
-@keyframes fall{
- to{transform:translateY(110vh) translateX(35px) rotate(360deg);opacity:.15}
-}
-section{
- padding:85px 20px;text-align:center;
- background:linear-gradient(145deg,#14243b,#263e59);
-}
-.heading{
- font-family:'Playfair Display',serif;
- font-size:clamp(32px,6vw,48px);
- color:#e6f4ff;margin-bottom:18px;
-}
-.sub{
- max-width:600px;margin:0 auto 35px;
- font-size:13px;line-height:2;color:#c2d6e8;
-}
-.cards{
- max-width:950px;margin:auto;
- display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:20px;
-}
-.card{
- padding:30px 20px;border-radius:22px;
- background:#ffffff0d;border:1px solid #ffffff20;
- transition:.35s;
-}
+.cable{position:absolute;top:24%;width:120%;left:-10%;height:2px;background:#eaf5ff;transform:rotate(-5deg)}
+.car{position:absolute;top:24%;left:-60px;font-size:35px;z-index:2;animation:ride 18s linear infinite}
+@keyframes ride{to{left:110%}}
+.snow{position:fixed;top:-20px;z-index:15;color:white;pointer-events:none;animation:fall linear forwards;text-shadow:0 0 8px white}
+@keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(360deg);opacity:.15}}
+section{padding:85px 20px;text-align:center;background:linear-gradient(145deg,#14243b,#263e59)}
+.heading{font-family:'Playfair Display',serif;font-size:clamp(32px,6vw,48px);color:#e6f4ff;margin-bottom:18px}
+.sub{max-width:600px;margin:0 auto 35px;font-size:13px;line-height:2;color:#c2d6e8}
+.cards{max-width:950px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{padding:30px 20px;border-radius:22px;background:#ffffff0d;border:1px solid #ffffff20;transition:.35s}
 .card:hover{transform:translateY(-8px);background:#ffffff20}
 .emoji{font-size:45px;margin-bottom:15px}
-.card h3{
- font-family:'Playfair Display',serif;
- color:#e7f4ff;font-size:23px;
-}
+.card h3{font-family:'Playfair Display',serif;color:#e7f4ff;font-size:23px}
 .card p{font-size:12px;color:#c1d3e5;line-height:1.9;margin-top:12px}
-
-/* SNOWY BUDDY */
-.buddy-section{
- background:linear-gradient(160deg,#233b59,#14243b);
-}
-.buddy{
- max-width:650px;margin:auto;padding:35px 20px;
- background:#ffffff12;border:1px solid #ffffff25;
- border-radius:28px;backdrop-filter:blur(10px);
-}
-.bear{
- font-size:100px;display:inline-block;
- cursor:pointer;
- animation:bounce 2.5s ease-in-out infinite;
- filter:drop-shadow(0 10px 15px #07172b);
-}
-@keyframes bounce{
- 0%,100%{transform:translateY(0) rotate(-5deg)}
- 50%{transform:translateY(-14px) rotate(5deg)}
-}
-.buddy h3{
- font-family:'Playfair Display',serif;
- font-size:30px;color:#eaf7ff;margin:12px 0;
-}
+.buddy-section{background:linear-gradient(160deg,#233b59,#14243b)}
+.buddy{max-width:650px;margin:auto;padding:35px 20px;background:#ffffff12;border:1px solid #ffffff25;border-radius:28px;backdrop-filter:blur(10px)}
+.bear{font-size:100px;display:inline-block;cursor:pointer;animation:bounce 2.5s ease-in-out infinite;filter:drop-shadow(0 10px 15px #07172b)}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-14px) rotate(5deg)}}
+.buddy h3{font-family:'Playfair Display',serif;font-size:30px;color:#eaf7ff;margin:12px 0}
 .buddy p{font-size:13px;color:#c9dceb;line-height:2}
-.buddy-message{
- margin:25px auto 10px;padding:22px;
- border-radius:18px;background:#ffffff12;
- color:#f1f8ff;line-height:2;font-size:14px;
- min-height:95px;
-}
-.buddy-buttons{
- display:flex;flex-wrap:wrap;
- justify-content:center;gap:5px;
-}
-
-/* DESTINATIONS */
-.travel{
- background:linear-gradient(180deg,#182b45,#304e70);
-}
-.destination-box{
- max-width:650px;margin:auto;padding:35px 20px;
- border:1px solid #ffffff30;border-radius:25px;
- background:#ffffff10;
-}
+.buddy-message{margin:25px auto 10px;padding:22px;border-radius:18px;background:#ffffff12;color:#f1f8ff;line-height:2;font-size:14px;min-height:95px;transition:opacity .25s}
+.buddy-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
+.travel{background:linear-gradient(180deg,#182b45,#304e70)}
+.destination-box{max-width:650px;margin:auto;padding:35px 20px;border:1px solid #ffffff30;border-radius:25px;background:#ffffff10}
 .destination-icon{font-size:70px}
-#destinationResult{
- font-family:'Playfair Display',serif;
- font-size:24px;line-height:1.8;
- color:#e9f5ff;margin:20px 0;
-}
-
-/* SURPRISE */
-.surprise{
- background:linear-gradient(145deg,#263e5b,#14243b);
-}
-.gift-box{
- max-width:600px;margin:auto;padding:35px 20px;
- background:#ffffff10;border-radius:25px;
- border:1px solid #ffffff25;
-}
-.gift{
- font-size:90px;cursor:pointer;
- display:inline-block;transition:.4s;
-}
+#destinationResult{font-family:'Playfair Display',serif;font-size:24px;line-height:1.8;color:#e9f5ff;margin:20px 0}
+.surprise{background:linear-gradient(145deg,#263e5b,#14243b)}
+.gift-box{max-width:600px;margin:auto;padding:35px 20px;background:#ffffff10;border-radius:25px;border:1px solid #ffffff25}
+.gift{font-size:90px;cursor:pointer;display:inline-block;transition:.4s}
 .gift:hover{transform:scale(1.15) rotate(8deg)}
-#giftMessage{
- color:#e9f5ff;line-height:2;
- margin-top:20px;font-size:14px;
-}
-footer{
- text-align:center;padding:35px 15px;
- background:#0d192b;color:#b5cbe0;font-size:12px;
- line-height:2;
-}
+#giftMessage{color:#e9f5ff;line-height:2;margin-top:20px;font-size:14px}
+footer{text-align:center;padding:35px 15px;background:#0d192b;color:#b5cbe0;font-size:12px;line-height:2}
 </style>
 </head>
-
 <body>
-
-<!-- MAIN WINTER WORLD -->
 <header class="hero">
- <div class="mountains">
-  <div class="peak p1"></div>
-  <div class="peak p2"></div>
-  <div class="peak p3"></div>
-  <div class="peak p4"></div>
- </div>
-
- <div class="cable"></div>
- <div class="car">🚡</div>
- <div class="ground"></div>
-
- <div class="hero-content">
-  <div class="tag">A LITTLE WORLD MADE WITH KINDNESS</div>
-  <h1>Sania's<br>Winter Wonderland</h1>
-  <p>
-   Snowy mountains, sweet little surprises,
-   beautiful adventures and a friendly companion.
-   Welcome to your little winter escape. ❄️
-  </p>
-  <button class="btn" onclick="go('buddy')">
-   MEET YOUR WINTER BUDDY 🐻‍❄️
-  </button>
-  <br>
-  <button class="btn" onclick="go('travel')">
-   EXPLORE THE WORLD ✈️
-  </button>
- </div>
+<div class="mountains"><div class="peak p1"></div><div class="peak p2"></div><div class="peak p3"></div><div class="peak p4"></div></div>
+<div class="cable"></div><div class="car">🚡</div><div class="ground"></div>
+<div class="hero-content">
+<div class="tag">A LITTLE WORLD MADE WITH KINDNESS</div>
+<h1>Sania's<br>Winter Wonderland</h1>
+<p>Snowy mountains, sweet little surprises, beautiful adventures and a friendly companion. Welcome to your little winter escape. ❄️</p>
+<button class="btn" onclick="go('buddy')">MEET YOUR WINTER BUDDY 🐻‍❄️</button><br>
+<button class="btn" onclick="go('travel')">EXPLORE THE WORLD ✈️</button>
+</div>
 </header>
-
-<!-- LITTLE INTERESTS -->
 <section>
- <h2 class="heading">A Few Favourite Things</h2>
- <p class="sub">A little sweetness makes every adventure better.</p>
-
- <div class="cards">
-  <div class="card">
-   <div class="emoji">🍫</div>
-   <h3>Dark Chocolate</h3>
-   <p>A little chocolate happiness for a cold winter day.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🍪</div>
-   <h3>Cookies</h3>
-   <p>Warm cookies, cozy moments and endless smiles.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🛍️</div>
-   <h3>Shopping</h3>
-   <p>Little discoveries, lovely finds and happy shopping days.</p>
-  </div>
-
-  <div class="card">
-   <div class="emoji">🏔️</div>
-   <h3>Travelling</h3>
-   <p>New places, new experiences and beautiful memories.</p>
-  </div>
- </div>
+<h2 class="heading">A Few Favourite Things</h2>
+<p class="sub">A little sweetness makes every adventure better.</p>
+<div class="cards">
+<div class="card"><div class="emoji">🍫</div><h3>Dark Chocolate</h3><p>A little chocolate happiness for a cold winter day.</p></div>
+<div class="card"><div class="emoji">🍪</div><h3>Cookies</h3><p>Warm cookies, cozy moments and endless smiles.</p></div>
+<div class="card"><div class="emoji">🛍️</div><h3>Shopping</h3><p>Little discoveries, lovely finds and happy shopping days.</p></div>
+<div class="card"><div class="emoji">🏔️</div><h3>Travelling</h3><p>New places, new experiences and beautiful memories.</p></div>
+</div>
 </section>
-
-<!-- SNOWY BUDDY -->
 <section class="buddy-section" id="buddy">
- <div class="tag">YOUR LITTLE WINTER COMPANION</div>
- <h2 class="heading">Meet Snowy!</h2>
- <p class="sub">
-  Snowy is here to bring a little happiness to your day.
-  Tap the bear or choose a message!
- </p>
-
- <div class="buddy">
-  <div class="bear" onclick="snowyTalk()">🐻‍❄️</div>
-  <h3>Hi, Sania! I'm Snowy.</h3>
-  <p>Your friendly little winter buddy.</p>
-
-  <div class="buddy-message" id="buddyMessage">
-   Hey Sania! How is your day going?
-   Remember to smile, take care of yourself
-   and never stop exploring. 💙
-  </div>
-
-  <div class="buddy-buttons">
-   <button class="btn" onclick="careMessage()">💗 I Need Some Care</button>
-   <button class="btn" onclick="chocolateMessage()">🍫 Chocolate Time</button>
-   <button class="btn" onclick="travelMessage()">🌍 Adventure Time</button>
-   <button class="btn" onclick="cookieMessage()">🍪 Cookie Surprise</button>
-  </div>
- </div>
+<div class="tag">YOUR LITTLE WINTER COMPANION</div>
+<h2 class="heading">Meet Snowy!</h2>
+<p class="sub">Snowy is here to bring a little happiness to your day. Tap the bear or choose a message!</p>
+<div class="buddy">
+<div class="bear" onclick="snowyTalk()">🐻‍❄️</div>
+<h3>Hi, Sania! I'm Snowy.</h3>
+<p>Your friendly little winter buddy.</p>
+<div class="buddy-message" id="buddyMessage">Hey Sania! How is your day going? Remember to smile, take care of yourself and never stop exploring. 💙</div>
+<div class="buddy-buttons">
+<button class="btn" onclick="careMessage()">💗 I Need Some Care</button>
+<button class="btn" onclick="chocolateMessage()">🍫 Chocolate Time</button>
+<button class="btn" onclick="travelMessage()">🌍 Adventure Time</button>
+<button class="btn" onclick="cookieMessage()">🍪 Cookie Surprise</button>
+</div>
+</div>
 </section>
-
-<!-- TRAVEL -->
 <section class="travel" id="travel">
- <div class="tag">YOUR NEXT ADVENTURE</div>
- <h2 class="heading">Where Shall We Go?</h2>
- <p class="sub">Let Snowy pick a beautiful destination for your imaginary winter holiday.</p>
-
- <div class="destination-box">
-  <div class="destination-icon" id="destinationIcon">🏔️</div>
-  <div id="destinationResult">
-   Somewhere beautiful is waiting for you...
-  </div>
-  <button class="btn" onclick="destination()">PICK MY DESTINATION ✈️</button>
- </div>
+<div class="tag">YOUR NEXT ADVENTURE</div>
+<h2 class="heading">Where Shall We Go?</h2>
+<p class="sub">Let Snowy pick a beautiful destination for your imaginary winter holiday.</p>
+<div class="destination-box">
+<div class="destination-icon" id="destinationIcon">🏔️</div>
+<div id="destinationResult">Somewhere beautiful is waiting for you...</div>
+<button class="btn" onclick="destination()">PICK MY DESTINATION ✈️</button>
+</div>
 </section>
-
-<!-- GIFT -->
 <section class="surprise">
- <div class="tag">A LITTLE SURPRISE</div>
- <h2 class="heading">Snowy's Gift Box 🎁</h2>
- <p class="sub">Tap the gift and discover something sweet.</p>
-
- <div class="gift-box">
-  <div class="gift" id="gift" onclick="openGift()">🎁</div>
-  <div id="giftMessage">
-   Your little surprise is waiting. Tap the gift!
-  </div>
- </div>
+<div class="tag">A LITTLE SURPRISE</div>
+<h2 class="heading">Snowy's Gift Box 🎁</h2>
+<p class="sub">Tap the gift and discover something sweet.</p>
+<div class="gift-box">
+<div class="gift" id="gift" onclick="openGift()">🎁</div>
+<div id="giftMessage">Your little surprise is waiting. Tap the gift!</div>
+</div>
 </section>
-
-<!-- FINAL MESSAGE -->
 <section>
- <h2 class="heading">A Little Reminder 💙</h2>
- <div class="buddy">
-  <div style="font-size:45px">❄️</div>
-  <p style="font-family:'Playfair Display',serif;font-size:24px;line-height:1.9;color:#e9f5ff">
-   "May you always find beautiful places to explore,
-   sweet moments to enjoy, and countless reasons to smile."
-  </p>
-  <br>
-  <p>Keep dreaming. Keep travelling. Keep shining, Sania.</p>
- </div>
+<h2 class="heading">A Little Reminder 💙</h2>
+<div class="buddy">
+<div style="font-size:45px">❄️</div>
+<p style="font-family:'Playfair Display',serif;font-size:24px;line-height:1.9;color:#e9f5ff">"May you always find beautiful places to explore, sweet moments to enjoy, and countless reasons to smile."</p>
+<br><p>Keep dreaming. Keep travelling. Keep shining, Sania.</p>
+</div>
 </section>
-
-<footer>
- SANIA'S WINTER WONDERLAND ❄️<br>
- A friendly little world of chocolate, cookies and adventures.<br>
- Made with kindness. 💙
-</footer>
-
+<footer>SANIA'S WINTER WONDERLAND ❄️<br>A friendly little world of chocolate, cookies and adventures.<br>Made with kindness. 💙</footer>
 <script>
-
-// CONTINUOUS SNOWFALL
 function createSnow(){
- const snow=document.createElement('div');
- snow.className='snow';
- snow.innerText=['❄','❅','❆','✧'][Math.floor(Math.random()*4)];
- snow.style.left=Math.random()*100+'vw';
- snow.style.fontSize=(10+Math.random()*18)+'px';
- const duration=5+Math.random()*8;
- snow.style.animationDuration=duration+'s';
- document.body.appendChild(snow);
- setTimeout(()=>snow.remove(),duration*1000);
+const snow=document.createElement('div');
+snow.className='snow';
+snow.innerText=['❄','❅','❆','✧'][Math.floor(Math.random()*4)];
+snow.style.left=Math.random()*100+'vw';
+snow.style.fontSize=(10+Math.random()*18)+'px';
+const duration=5+Math.random()*8;
+snow.style.animationDuration=duration+'s';
+document.body.appendChild(snow);
+setTimeout(()=>snow.remove(),duration*1000);
 }
 setInterval(createSnow,130);
-
-// SCROLL
-function go(id){
- document.getElementById(id).scrollIntoView({behavior:'smooth'});
-}
-
-// SNOWY MESSAGES
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
 const messages={
- care:[
-  "Hey Sania! Take a deep breath. You don't have to figure everything out today. 💙",
-  "A little reminder: you deserve kindness, especially from yourself. 🌸",
-  "It's okay to slow down. Even winter has its quiet moments. ❄️",
-  "Drink some water, take a little break and remember to smile. 🐻‍❄️",
-  "You are allowed to have difficult days. Be gentle with yourself. 💗"
- ],
- chocolate:[
-  "Snowy says: Emergency dark chocolate break! 🍫",
-  "A little chocolate, a cozy blanket and a beautiful day. Perfect!",
-  "Important winter rule: chocolate is always a lovely idea. 😂"
- ],
- cookie:[
-  "Fresh virtual cookies coming your way! 🍪🍪🍪",
-  "Snowy baked these especially for your imaginary winter cafe!",
-  "Cookie of the day: extra chocolate chips, please! 🍪"
- ],
- travel:[
-  "Pack your bags! Beautiful places are waiting. ✈️",
-  "One day, you might be watching the snow fall from a cozy mountain cabin. 🏔️",
-  "The world is full of beautiful places. Keep exploring! 🌍"
- ]
-};
-
+care:[
+"Hey Sania! Take a deep breath. You don't have to figure everything out today. 💙",
+"A little reminder: you deserve kindness, especially from yourself. 🌸",
+"It's okay to slow down. Even winter has its quiet moments. ❄️",
+"Drink some water, take a little break and remember to smile. 🐻‍❄️",
+"You are allowed to have difficult days. Be gentle with yourself. 💗"
+],
+chocolate:[
+"Snowy says: Emergency dark chocolate break! 🍫",
+"A little chocolate, a cozy blanket and a beautiful day. Perfect!",
+"Important winter rule: chocolate is always a lovely idea. 😂"
+],
+cookie:[
+"Fresh virtual cookies coming your way! 🍪🍪🍪",
+"Snowy baked these especially for your imaginary winter cafe!",
+"Cookie of the day: extra chocolate chips, please! 🍪"
+],
+travel:[
+"Pack your bags! Beautiful places are waiting. ✈️",
+"One day, you might be watching the snow fall from a cozy mountain cabin. 🏔️",
+"The world is full of beautiful places. Keep exploring! 🌍"
+]};
 function showMessage(category){
- const list=messages[category];
- const message=list[Math.floor(Math.random()*list.length)];
- const box=document.getElementById('buddyMessage');
- box.style.opacity=0;
- setTimeout(()=>{
-  box.innerText=message;
-  box.style.opacity=1;
- },250);
+const list=messages[category];
+const message=list[Math.floor(Math.random()*list.length)];
+const box=document.getElementById('buddyMessage');
+box.style.opacity=0;
+setTimeout(()=>{box.innerText=message;box.style.opacity=1;},250);
 }
-
-function snowyTalk(){
- showMessage('care');
-}
+function snowyTalk(){showMessage('care')}
 function careMessage(){showMessage('care')}
 function chocolateMessage(){showMessage('chocolate')}
 function cookieMessage(){showMessage('cookie')}
 function travelMessage(){showMessage('travel')}
-
-// RANDOM DESTINATIONS
 const places=[
- {name:"Switzerland 🇨🇭 — Snowy mountains and magical villages.",icon:"🏔️"},
- {name:"Finland 🇫🇮 — Northern lights and beautiful forests.",icon:"🌌"},
- {name:"Japan 🇯🇵 — Peaceful snowy streets and winter beauty.",icon:"🏯"},
- {name:"Norway 🇳🇴 — Fjords, mountains and northern lights.",icon:"❄️"},
- {name:"Canada 🇨🇦 — Frozen lakes and endless forests.",icon:"🌲"},
- {name:"Austria 🇦🇹 — Beautiful alpine villages and winter charm.",icon:"🏡"}
+{name:"Switzerland 🇨🇭 — Snowy mountains and magical villages.",icon:"🏔️"},
+{name:"Finland 🇫🇮 — Northern lights and beautiful forests.",icon:"🌌"},
+{name:"Japan 🇯🇵 — Peaceful snowy streets and winter beauty.",icon:"🏯"},
+{name:"Norway 🇳🇴 — Fjords, mountains and northern lights.",icon:"❄️"},
+{name:"Canada 🇨🇦 — Frozen lakes and endless forests.",icon:"🌲"},
+{name:"Austria 🇦🇹 — Beautiful alpine villages and winter charm.",icon:"🏡"}
 ];
-
 let previous=-1;
-
 function destination(){
- let n;
- do{
-  n=Math.floor(Math.random()*places.length);
- }while(n===previous);
- previous=n;
-
- document.getElementById('destinationIcon').innerText=places[n].icon;
- document.getElementById('destinationResult').innerText=places[n].name;
+let n;
+do{n=Math.floor(Math.random()*places.length)}while(n===previous);
+previous=n;
+document.getElementById('destinationIcon').innerText=places[n].icon;
+document.getElementById('destinationResult').innerText=places[n].name;
 }
-
-// GIFT BOX
 let giftOpened=false;
-
 function openGift(){
- const gift=document.getElementById('gift');
- const message=document.getElementById('giftMessage');
-
- if(!giftOpened){
-  giftOpened=true;
-  gift.innerText='🎉';
-  message.innerHTML=
-   "SURPRISE! 🎊<br><br>"+
-   "🍫 A little chocolate happiness<br>"+
-   "🍪 A box of imaginary cookies<br>"+
-   "✈️ An unlimited ticket to dream destinations<br><br>"+
-   "And one reminder: never stop finding joy in little things. 💙";
- }else{
-  gift.innerText='🎁';
-  message.innerText="Snowy's gift has already been opened! Hope it made you smile. ❄️";
- }
+const gift=document.getElementById('gift');
+const message=document.getElementById('giftMessage');
+if(!giftOpened){
+giftOpened=true;
+gift.innerText='🎉';
+message.innerHTML="SURPRISE! 🎊<br><br>🍫 A little chocolate happiness<br>🍪 A box of imaginary cookies<br>✈️ An unlimited ticket to dream destinations<br><br>And one reminder: never stop finding joy in little things. 💙";
+}else{
+gift.innerText='🎁';
+message.innerText="Snowy's gift has already been opened! Hope it made you smile. ❄️";
 }
-
+}
 </script>
-
 </body>
 </html>
